@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Wholesale.Api/Wholesale.Api.csproj" />
+  <Project Path="Wholesale.Application/Wholesale.Application.csproj" />
+  <Project Path="Wholesale.Domain/Wholesale.Domain.csproj" />
+  <Project Path="Wholesale.Infrastructure/Wholesale.Infrastructure.csproj" />
+</Solution>
