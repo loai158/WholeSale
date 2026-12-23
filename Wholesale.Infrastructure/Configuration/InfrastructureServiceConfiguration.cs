@@ -11,8 +11,10 @@ namespace Wholesale.Infrastructure.Configuration
     {
         public static IServiceCollection AddInfrastructureServices(this IServiceCollection services, IConfiguration configuration)
         {
+            // Database Context
             services.AddDbContext<AppDbContext>(options =>
                 options.UseSqlServer(configuration.GetConnectionString("DefaultConnection")));
+            // Identity Configuration
             services.AddIdentity<ApplicationUser, ApplicationRole>(options =>
             {
                 options.Password.RequireDigit = true;
@@ -22,7 +24,10 @@ namespace Wholesale.Infrastructure.Configuration
             })
                 .AddEntityFrameworkStores<AppDbContext>()
                 .AddDefaultTokenProviders();
+
+
             return services;
+
         }
     }
 }
